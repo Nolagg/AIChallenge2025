@@ -1,0 +1,12 @@
+UPDATED ANALYSIS WITH ACTUAL TIME-OF-USE RATES
+==================================================
+
+Current annual electricity cost: €277.43
+Total annual savings potential: €2331.83
+Peak vs EV rate differential: €0.3819/kWh
+Day vs EV rate differential: €0.2497/kWh
+
+Top 3 Opportunities:
+1. Immersion Heater (Water Heating): €669.09/year
+2. Electric Vehicle Charging: €557.57/year
+3. Heat Pump Water Heater (Alternative): €501.82/year

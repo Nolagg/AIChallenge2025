@@ -1,0 +1,10 @@
+DETAILED LOAD SHIFTING PLAN SUMMARY
+=============================================
+
+total_annual_savings_potential: 754.8199999999999
+total_implementation_cost: 1500
+overall_payback_years: 1.987228743276543
+realistic_annual_savings: 2880
+top_priority_appliance: Immersion Heater
+quickest_win: Manual appliance scheduling
+highest_impact: Water heating optimization

@@ -1,0 +1,9 @@
+BATTERY STORAGE AND LOAD SHIFTING OPTIMIZATION SUMMARY
+============================================================
+
+optimal_battery_capacity: 3.0
+battery_annual_savings: 0.0
+load_shift_annual_savings: 197.93200000000002
+combined_annual_savings: 197.93200000000002
+total_implementation_cost: 7900.0
+overall_payback_years: 39.912697289978375

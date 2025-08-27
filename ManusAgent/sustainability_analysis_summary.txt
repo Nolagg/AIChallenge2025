@@ -1,0 +1,10 @@
+SUSTAINABILITY ANALYSIS SUMMARY
+========================================
+
+annual_co2_reduction_kg: 1130.8
+equivalent_car_km_avoided: 9423.7
+equivalent_trees_planted: 51.4
+carbon_payback_years: 0.1
+net_annual_carbon_benefit_kg: 1124.5
+peak_demand_reduction_kwh: 15.5
+renewable_integration_kwh: 4650.1
