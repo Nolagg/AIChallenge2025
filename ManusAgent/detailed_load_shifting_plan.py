@@ -9,7 +9,7 @@ warnings.filterwarnings('ignore')
 print("Creating detailed load shifting plan with specific appliance analysis...")
 
 # Load data
-df = pd.read_csv('/home/ubuntu/processed_smart_meter_data.csv')
+df = pd.read_csv('data/processed_smart_meter_data.csv')
 df['datetime'] = pd.to_datetime(df['datetime'])
 
 print("="*80)
@@ -467,7 +467,7 @@ summary_data = {
     'highest_impact': 'Water heating optimization'
 }
 
-with open('/home/ubuntu/load_shifting_plan_summary.txt', 'w') as f:
+with open('load_shifting_plan_summary.txt', 'w') as f:
     f.write("DETAILED LOAD SHIFTING PLAN SUMMARY\n")
     f.write("=" * 45 + "\n\n")
     for key, value in summary_data.items():

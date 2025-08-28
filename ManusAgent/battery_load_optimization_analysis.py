@@ -7,11 +7,11 @@ import warnings
 warnings.filterwarnings('ignore')
 
 print("Loading data for detailed optimization analysis...")
-df = pd.read_csv('/home/ubuntu/processed_smart_meter_data.csv')
+df = pd.read_csv('data/processed_smart_meter_data.csv')
 df['datetime'] = pd.to_datetime(df['datetime'])
 
 # Load forecast data
-future_df = pd.read_csv('/home/ubuntu/future_predictions.csv', index_col=0)
+future_df = pd.read_csv('future_predictions.csv', index_col=0)
 future_df.index = pd.to_datetime(future_df.index)
 
 print("="*70)
@@ -273,7 +273,7 @@ analysis_summary = {
 }
 
 # Save to file
-with open('/home/ubuntu/optimization_summary.txt', 'w') as f:
+with open('optimization_summary.txt', 'w') as f:
     f.write("BATTERY STORAGE AND LOAD SHIFTING OPTIMIZATION SUMMARY\n")
     f.write("=" * 60 + "\n\n")
     for key, value in analysis_summary.items():

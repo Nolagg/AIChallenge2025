@@ -8,7 +8,7 @@ print("Analyzing tariff plans against your current usage patterns...")
 
 # Read the tariff plans file
 try:
-    tariff_df = pd.read_excel('/home/ubuntu/upload/TariffPlans.xlsx')
+    tariff_df = pd.read_excel('upload/TariffPlans.xlsx')
     print(f"Successfully loaded tariff plans file with {len(tariff_df)} rows and {len(tariff_df.columns)} columns")
     print("\nColumns in the file:")
     print(tariff_df.columns.tolist())

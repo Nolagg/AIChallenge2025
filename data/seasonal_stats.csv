@@ -1,0 +1,5 @@
+season,consumption_kwh_mean,consumption_kwh_sum,generation_kwh_mean,generation_kwh_sum,net_energy_kwh_mean,net_energy_kwh_sum
+Autumn,0.189,1655.108,0.013,116.632,0.176,1538.476
+Spring,0.188,1657.64,0.053,468.33,0.135,1189.31
+Summer,0.185,1627.984,0.053,464.44,0.132,1163.544
+Winter,0.236,2036.218,0.006,47.45,0.231,1988.768

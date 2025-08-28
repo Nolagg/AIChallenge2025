@@ -4,7 +4,7 @@ import seaborn as sns
 import numpy as np
 
 # Load the analysis results
-results_df = pd.read_csv('/home/ubuntu/tariff_analysis_results.csv')
+results_df = pd.read_csv('tariff_analysis_results.csv')
 
 # Set up the plotting style
 plt.style.use('default')
@@ -121,7 +121,7 @@ for i, (supplier, data) in enumerate(supplier_analysis.iterrows()):
                 ha='center', fontsize=8)
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/tariff_analysis_visualization.png', dpi=300, bbox_inches='tight')
+plt.savefig('tariff_analysis_visualization.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # Create a detailed comparison chart for top 10 plans
@@ -158,7 +158,7 @@ for i, (_, row) in enumerate(top_10.iterrows()):
                va='center', fontweight='bold', color='green')
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/top_10_tariff_comparison.png', dpi=300, bbox_inches='tight')
+plt.savefig('top_10_tariff_comparison.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # Create EV rate analysis chart
@@ -188,7 +188,7 @@ if len(ev_plans) > 0:
                    ha='center', va='bottom', fontweight='bold')
     
     plt.tight_layout()
-    plt.savefig('/home/ubuntu/ev_rate_plans_analysis.png', dpi=300, bbox_inches='tight')
+    plt.savefig('ev_rate_plans_analysis.png', dpi=300, bbox_inches='tight')
     plt.close()
 
 print("✅ Visualizations created:")

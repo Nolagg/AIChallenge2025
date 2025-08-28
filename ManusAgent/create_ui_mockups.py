@@ -71,7 +71,7 @@ def create_landing_page_mockup():
     
     plt.title('Landing Page Mockup - EnergyOptimize Ireland', fontsize=16, fontweight='bold', pad=20)
     plt.tight_layout()
-    plt.savefig('/home/ubuntu/landing_page_mockup.png', dpi=300, bbox_inches='tight', facecolor='white')
+    plt.savefig('landing_page_mockup.png', dpi=300, bbox_inches='tight', facecolor='white')
     plt.close()
 
 def create_upload_flow_mockup():
@@ -284,7 +284,7 @@ def create_upload_flow_mockup():
     
     plt.suptitle('Upload Flow & Results - EnergyOptimize Ireland', fontsize=18, fontweight='bold', y=0.95)
     plt.tight_layout()
-    plt.savefig('/home/ubuntu/upload_flow_mockup.png', dpi=300, bbox_inches='tight', facecolor='white')
+    plt.savefig('upload_flow_mockup.png', dpi=300, bbox_inches='tight', facecolor='white')
     plt.close()
 
 def create_report_generation_mockup():
@@ -371,7 +371,7 @@ def create_report_generation_mockup():
     
     plt.title('Report Generation Interface - EnergyOptimize Ireland', fontsize=16, fontweight='bold', pad=20)
     plt.tight_layout()
-    plt.savefig('/home/ubuntu/report_generation_mockup.png', dpi=300, bbox_inches='tight', facecolor='white')
+    plt.savefig('report_generation_mockup.png', dpi=300, bbox_inches='tight', facecolor='white')
     plt.close()
 
 def create_mobile_mockup():
@@ -493,7 +493,7 @@ def create_mobile_mockup():
     
     plt.suptitle('Mobile Interface Mockups - EnergyOptimize Ireland', fontsize=16, fontweight='bold', y=0.95)
     plt.tight_layout()
-    plt.savefig('/home/ubuntu/mobile_mockups.png', dpi=300, bbox_inches='tight', facecolor='white')
+    plt.savefig('mobile_mockups.png', dpi=300, bbox_inches='tight', facecolor='white')
     plt.close()
 
 # Generate all mockups

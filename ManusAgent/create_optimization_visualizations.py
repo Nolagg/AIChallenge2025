@@ -15,7 +15,7 @@ plt.rcParams['font.size'] = 10
 print("Creating optimization strategy visualizations...")
 
 # Load data
-df = pd.read_csv('/home/ubuntu/processed_smart_meter_data.csv')
+df = pd.read_csv('data/processed_smart_meter_data.csv')
 df['datetime'] = pd.to_datetime(df['datetime'])
 
 # 1. LOAD SHIFTING OPPORTUNITY VISUALIZATION
@@ -100,7 +100,7 @@ for i, (phase, payback) in enumerate(zip(phases, payback_periods)):
                 ha='center', va='bottom', fontsize=9, fontweight='bold')
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/load_shifting_analysis.png', dpi=300, bbox_inches='tight')
+plt.savefig('load_shifting_analysis.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 2. DETAILED IMPLEMENTATION STRATEGY
@@ -183,7 +183,7 @@ for i, tech in enumerate(technologies):
                       textcoords='offset points', fontsize=9, ha='left')
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/implementation_strategy.png', dpi=300, bbox_inches='tight')
+plt.savefig('implementation_strategy.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 3. MONTHLY OPTIMIZATION POTENTIAL
@@ -221,7 +221,7 @@ axes[1].text(11, cumulative_potential[-1] + 5, f'€{cumulative_potential[-1]:.0
             ha='center', va='bottom', fontweight='bold', color='lightblue')
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/monthly_optimization_potential.png', dpi=300, bbox_inches='tight')
+plt.savefig('monthly_optimization_potential.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 print("Optimization visualizations created successfully!")

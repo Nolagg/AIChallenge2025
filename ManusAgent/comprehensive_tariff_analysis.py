@@ -9,7 +9,7 @@ print("="*80)
 
 # Read the tariff plans file
 try:
-    tariff_df = pd.read_excel('/home/ubuntu/upload/TariffPlans.xlsx')
+    tariff_df = pd.read_excel('TariffPlans.xlsx')
     print(f"✅ Successfully loaded {len(tariff_df)} tariff plans")
     print(f"📊 Columns available: {list(tariff_df.columns)}")
     
@@ -30,13 +30,8 @@ except Exception as e:
 print(f"\n📊 YOUR CURRENT CONSUMPTION PATTERNS")
 print("="*50)
 
-# Hourly consumption (kWh per hour) - from smart meter analysis
-hourly_consumption = {
-    0: 0.160, 1: 0.160, 2: 0.200, 3: 0.240, 4: 0.160, 5: 0.120,
-    6: 0.100, 7: 0.080, 8: 0.060, 9: 0.060, 10: 0.060, 11: 0.080,
-    12: 0.120, 13: 0.160, 14: 0.240, 15: 0.300, 16: 0.280, 17: 0.220,
-    18: 0.360, 19: 0.500, 20: 0.960, 21: 0.700, 22: 0.400, 23: 0.240
-}
+hourly_df = pd.read_csv("hourly_patterns.csv")
+hourly_consumption = hourly_df["avg_consumption"].to_dict()
 
 # Your current rate structure
 current_rates = {

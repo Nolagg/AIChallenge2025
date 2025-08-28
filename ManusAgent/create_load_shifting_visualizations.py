@@ -132,7 +132,7 @@ axes[1,1].grid(True, alpha=0.3)
 axes[1,1].set_xticks(range(0, 24, 2))
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/load_shifting_plan_overview.png', dpi=300, bbox_inches='tight')
+plt.savefig('load_shifting_plan_overview.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 2. IMPLEMENTATION PHASES DETAILED VIEW
@@ -209,7 +209,7 @@ axes[1,1].axhline(y=20, color='red', linestyle='--', alpha=0.7, label='20% ROI T
 axes[1,1].legend()
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/implementation_phases_detail.png', dpi=300, bbox_inches='tight')
+plt.savefig('implementation_phases_detail.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 3. SEASONAL OPTIMIZATION STRATEGY
@@ -268,7 +268,7 @@ for i, (savings, investment, benefit) in enumerate(zip(cumulative_savings, cumul
                 ha='center', va='bottom', fontsize=10, fontweight='bold', color='blue')
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/seasonal_and_longterm_strategy.png', dpi=300, bbox_inches='tight')
+plt.savefig('seasonal_and_longterm_strategy.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 print("Load shifting plan visualizations created successfully!")

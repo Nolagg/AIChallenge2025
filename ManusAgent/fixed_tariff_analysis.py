@@ -8,7 +8,7 @@ print("🔍 COMPREHENSIVE TARIFF ANALYSIS FOR IRISH ENERGY PLANS")
 print("="*80)
 
 # Read the tariff plans file
-tariff_df = pd.read_excel('/home/ubuntu/upload/TariffPlans.xlsx')
+tariff_df = pd.read_excel('upload/TariffPlans.xlsx')
 print(f"✅ Successfully loaded {len(tariff_df)} tariff plans")
 
 # Your current consumption pattern (from previous analysis)
@@ -322,7 +322,7 @@ print("="*40)
 
 # Save detailed results
 results_df = pd.DataFrame(tariff_results)
-results_df.to_csv('/home/ubuntu/tariff_analysis_results.csv', index=False)
+results_df.to_csv('tariff_analysis_results.csv', index=False)
 print(f"✅ Detailed results saved to tariff_analysis_results.csv")
 
 # Summary statistics

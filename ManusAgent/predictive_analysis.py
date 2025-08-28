@@ -9,13 +9,13 @@ import warnings
 warnings.filterwarnings('ignore')
 
 print("Loading data for predictive analysis...")
-df = pd.read_csv('/home/ubuntu/processed_smart_meter_data.csv')
+df = pd.read_csv('data/processed_smart_meter_data.csv')
 df['datetime'] = pd.to_datetime(df['datetime'])
 
 # Load aggregated data
-daily_stats = pd.read_csv('/home/ubuntu/daily_energy_stats.csv', index_col=0)
+daily_stats = pd.read_csv('daily_energy_stats.csv', index_col=0)
 daily_stats.index = pd.to_datetime(daily_stats.index)
-monthly_stats = pd.read_csv('/home/ubuntu/monthly_stats.csv', index_col=[0,1])
+monthly_stats = pd.read_csv('monthly_stats.csv', index_col=[0,1])
 
 print("="*60)
 print("PREDICTIVE MODELING AND FORECASTING ANALYSIS")
@@ -241,8 +241,8 @@ print(f"Additional annual savings: €{battery_savings:.2f}")
 print(f"Total optimized savings: €{projected_annual_savings + battery_savings:.2f}")
 
 # Save predictions
-future_df.to_csv('/home/ubuntu/future_predictions.csv')
-future_monthly.to_csv('/home/ubuntu/future_monthly_predictions.csv')
+future_df.to_csv('future_predictions.csv')
+future_monthly.to_csv('future_monthly_predictions.csv')
 
 print(f"\nPredictions saved to:")
 print("- future_predictions.csv (daily predictions)")

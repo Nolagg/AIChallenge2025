@@ -9,7 +9,7 @@ warnings.filterwarnings('ignore')
 print("Updating analysis with actual time-of-use electricity rates...")
 
 # Load data
-df = pd.read_csv('/home/ubuntu/processed_smart_meter_data.csv')
+df = pd.read_csv('data/processed_smart_meter_data.csv')
 df['datetime'] = pd.to_datetime(df['datetime'])
 
 print("="*80)
@@ -328,7 +328,7 @@ for i, item in enumerate(priority_analysis, 1):
     print()
 
 # Save updated analysis
-with open('/home/ubuntu/updated_rate_analysis_summary.txt', 'w') as f:
+with open('updated_rate_analysis_summary.txt', 'w') as f:
     f.write("UPDATED ANALYSIS WITH ACTUAL TIME-OF-USE RATES\n")
     f.write("=" * 50 + "\n\n")
     f.write(f"Current annual electricity cost: €{current_annual_cost:.2f}\n")

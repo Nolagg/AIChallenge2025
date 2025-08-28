@@ -15,15 +15,15 @@ plt.rcParams['font.size'] = 10
 print("Loading historical and forecast data...")
 
 # Load historical data
-df = pd.read_csv('/home/ubuntu/processed_smart_meter_data.csv')
+df = pd.read_csv('data/processed_smart_meter_data.csv')
 df['datetime'] = pd.to_datetime(df['datetime'])
-daily_stats = pd.read_csv('/home/ubuntu/daily_energy_stats.csv', index_col=0)
+daily_stats = pd.read_csv('daily_energy_stats.csv', index_col=0)
 daily_stats.index = pd.to_datetime(daily_stats.index)
 
 # Load forecast data
-future_df = pd.read_csv('/home/ubuntu/future_predictions.csv', index_col=0)
+future_df = pd.read_csv('future_predictions.csv', index_col=0)
 future_df.index = pd.to_datetime(future_df.index)
-future_monthly = pd.read_csv('/home/ubuntu/future_monthly_predictions.csv', index_col=0)
+future_monthly = pd.read_csv('future_monthly_predictions.csv', index_col=0)
 future_monthly.index = pd.to_datetime(future_monthly.index)
 
 print("Creating forecast visualizations...")
@@ -91,7 +91,7 @@ axes[2].legend()
 axes[2].grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/forecast_comparison.png', dpi=300, bbox_inches='tight')
+plt.savefig('forecast_comparison.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 2. MONTHLY FORECAST ANALYSIS
@@ -161,7 +161,7 @@ axes[1,1].set_xticklabels(month_names)
 axes[1,1].grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/monthly_forecast_analysis.png', dpi=300, bbox_inches='tight')
+plt.savefig('monthly_forecast_analysis.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 3. SCENARIO ANALYSIS VISUALIZATION
@@ -255,7 +255,7 @@ axes[1,1].tick_params(axis='x', rotation=45)
 axes[1,1].grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/scenario_analysis.png', dpi=300, bbox_inches='tight')
+plt.savefig('scenario_analysis.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 print("Forecast visualizations created successfully!")

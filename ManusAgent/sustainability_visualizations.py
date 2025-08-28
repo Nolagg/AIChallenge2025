@@ -121,7 +121,7 @@ for year in milestone_years:
                       fontsize=10, ha='center', color='darkgreen', fontweight='bold')
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/sustainability_benefits_overview.png', dpi=300, bbox_inches='tight')
+plt.savefig('sustainability_benefits_overview.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 2. LOAD SHIFTING VS BATTERY STORAGE SUSTAINABILITY COMPARISON
@@ -195,7 +195,7 @@ for bar, score in zip(bars, impact_scores):
                    f'{score}/10', ha='center', va='bottom', fontweight='bold', fontsize=11)
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/sustainability_strategy_comparison.png', dpi=300, bbox_inches='tight')
+plt.savefig('sustainability_strategy_comparison.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 3. SEASONAL SUSTAINABILITY IMPACT
@@ -256,7 +256,7 @@ axes[1].text(0.02, 0.98, 'Load shifting remains beneficial\neven as grid decarbo
             bbox=dict(boxstyle='round', facecolor='lightblue', alpha=0.8))
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/seasonal_sustainability_trends.png', dpi=300, bbox_inches='tight')
+plt.savefig('seasonal_sustainability_trends.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 print("Sustainability visualizations created successfully!")

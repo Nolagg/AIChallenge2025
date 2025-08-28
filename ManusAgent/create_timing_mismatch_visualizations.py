@@ -15,7 +15,7 @@ plt.rcParams['font.size'] = 10
 print("Creating visualizations for the 4-6 Hour Problem...")
 
 # Load data
-df = pd.read_csv('/home/ubuntu/processed_smart_meter_data.csv')
+df = pd.read_csv('data/processed_smart_meter_data.csv')
 df['datetime'] = pd.to_datetime(df['datetime'])
 
 # Calculate hourly patterns
@@ -127,7 +127,7 @@ axes[2].grid(True, alpha=0.3)
 axes[2].set_xticks(range(0, 24, 2))
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/timing_mismatch_problem.png', dpi=300, bbox_inches='tight')
+plt.savefig('timing_mismatch_problem.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 2. SEASONAL VARIATION OF THE PROBLEM
@@ -184,7 +184,7 @@ for i, (season_name, months) in enumerate(seasons.items()):
     ax.set_xticks(range(0, 24, 4))
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/seasonal_timing_patterns.png', dpi=300, bbox_inches='tight')
+plt.savefig('seasonal_timing_patterns.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 3. SOLUTION COMPARISON VISUALIZATION
@@ -270,7 +270,7 @@ for bar, savings in zip(bars, annual_savings):
                    f'€{savings:.0f}', ha='center', va='bottom', fontweight='bold')
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/solution_comparison.png', dpi=300, bbox_inches='tight')
+plt.savefig('solution_comparison.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 print("Timing mismatch visualizations created successfully!")

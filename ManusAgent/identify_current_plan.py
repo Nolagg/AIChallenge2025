@@ -19,7 +19,7 @@ print(f"Peak Rate (5pm-7pm): {your_rates['peak']:.2f}¢/kWh")
 print(f"EV Rate (2am-5am): {your_rates['ev']:.2f}¢/kWh")
 
 # Load the tariff database
-tariff_df = pd.read_excel('/home/ubuntu/upload/TariffPlans.xlsx')
+tariff_df = pd.read_excel('upload/TariffPlans.xlsx')
 print(f"\n📊 Searching through {len(tariff_df)} tariff plans...")
 
 # Function to match rates with tolerance

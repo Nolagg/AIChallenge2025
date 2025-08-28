@@ -9,7 +9,7 @@ warnings.filterwarnings('ignore')
 print("Analyzing sustainability benefits of load shifting and battery storage...")
 
 # Load data
-df = pd.read_csv('/home/ubuntu/processed_smart_meter_data.csv')
+df = pd.read_csv('data/processed_smart_meter_data.csv')
 df['datetime'] = pd.to_datetime(df['datetime'])
 
 print("="*80)
@@ -292,7 +292,7 @@ sustainability_summary = {
     'renewable_integration_kwh': total_shifted_kwh
 }
 
-with open('/home/ubuntu/sustainability_analysis_summary.txt', 'w') as f:
+with open('sustainability_analysis_summary.txt', 'w') as f:
     f.write("SUSTAINABILITY ANALYSIS SUMMARY\n")
     f.write("=" * 40 + "\n\n")
     for key, value in sustainability_summary.items():

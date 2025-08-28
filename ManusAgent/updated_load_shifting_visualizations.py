@@ -139,7 +139,7 @@ for i, (rate, arbitrage) in enumerate(zip(period_rates, arbitrage_vs_ev)):
                       ha='center', va='bottom', fontsize=9, fontweight='bold')
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/updated_rate_analysis_overview.png', dpi=300, bbox_inches='tight')
+plt.savefig('updated_rate_analysis_overview.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 2. OPTIMAL SCHEDULING STRATEGY
@@ -221,7 +221,7 @@ axes[1].text(0.02, 0.98, f'Daily Savings: €{daily_savings:.3f}\nAnnual Savings
             bbox=dict(boxstyle='round', facecolor='lightblue', alpha=0.8), fontweight='bold')
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/optimal_scheduling_strategy.png', dpi=300, bbox_inches='tight')
+plt.savefig('optimal_scheduling_strategy.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 3. IMPLEMENTATION TIMELINE WITH ACTUAL SAVINGS
@@ -304,7 +304,7 @@ for bar, value in zip(bars, scenario_differentials):
                    f'€{value:.3f}', ha='center', va='bottom', fontweight='bold', fontsize=10)
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/updated_implementation_timeline.png', dpi=300, bbox_inches='tight')
+plt.savefig('updated_implementation_timeline.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 print("Updated visualizations created successfully!")

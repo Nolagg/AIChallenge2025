@@ -14,18 +14,18 @@ plt.rcParams['figure.figsize'] = (12, 8)
 plt.rcParams['font.size'] = 10
 
 print("Loading data for visualization...")
-df = pd.read_csv('/home/ubuntu/processed_smart_meter_data.csv')
+df = pd.read_csv('data/processed_smart_meter_data.csv')
 df['datetime'] = pd.to_datetime(df['datetime'])
 
 # Load aggregated data
-daily_stats = pd.read_csv('/home/ubuntu/daily_energy_stats.csv', index_col=0)
+daily_stats = pd.read_csv('daily_energy_stats.csv', index_col=0)
 daily_stats.index = pd.to_datetime(daily_stats.index)
-hourly_patterns = pd.read_csv('/home/ubuntu/hourly_patterns.csv', index_col=0)
-weekly_patterns = pd.read_csv('/home/ubuntu/weekly_patterns.csv', index_col=0)
-monthly_stats = pd.read_csv('/home/ubuntu/monthly_stats.csv', index_col=[0,1])
+hourly_patterns = pd.read_csv('hourly_patterns.csv', index_col=0)
+weekly_patterns = pd.read_csv('weekly_patterns.csv', index_col=0)
+monthly_stats = pd.read_csv('monthly_stats.csv', index_col=[0,1])
 
 # Load seasonal stats with proper handling
-seasonal_raw = pd.read_csv('/home/ubuntu/seasonal_stats.csv', header=[0,1], index_col=0)
+seasonal_raw = pd.read_csv('seasonal_stats.csv', header=[0,1], index_col=0)
 seasonal_raw.columns = seasonal_raw.columns.droplevel(0)  # Remove first level
 seasonal_stats = seasonal_raw
 
@@ -67,7 +67,7 @@ axes[2].legend()
 axes[2].grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/time_series_overview.png', dpi=300, bbox_inches='tight')
+plt.savefig('time_series_overview.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 2. HOURLY PATTERNS
@@ -109,7 +109,7 @@ axes[1,1].set_ylabel('Average Generation (kWh)')
 axes[1,1].grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/hourly_patterns.png', dpi=300, bbox_inches='tight')
+plt.savefig('hourly_patterns.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 3. SEASONAL AND WEEKLY PATTERNS
@@ -143,7 +143,7 @@ axes[1,1].set_ylabel('Average Generation (kWh)')
 axes[1,1].grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/seasonal_weekly_patterns.png', dpi=300, bbox_inches='tight')
+plt.savefig('seasonal_weekly_patterns.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 4. MONTHLY TRENDS
@@ -171,7 +171,7 @@ axes[1].legend()
 axes[1].grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/monthly_trends.png', dpi=300, bbox_inches='tight')
+plt.savefig('monthly_trends.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 5. ENERGY BALANCE AND COST ANALYSIS
@@ -224,7 +224,7 @@ axes[1,1].set_xlabel('Date')
 axes[1,1].grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/energy_balance_costs.png', dpi=300, bbox_inches='tight')
+plt.savefig('energy_balance_costs.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 # 6. GENERATION EFFICIENCY ANALYSIS
@@ -274,7 +274,7 @@ axes[1,1].pie(gen_counts, labels=generation_categories, autopct='%1.1f%%', start
 axes[1,1].set_title('Distribution of Daily Generation Levels', fontsize=12, fontweight='bold')
 
 plt.tight_layout()
-plt.savefig('/home/ubuntu/generation_efficiency.png', dpi=300, bbox_inches='tight')
+plt.savefig('generation_efficiency.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 print("All visualizations created successfully!")

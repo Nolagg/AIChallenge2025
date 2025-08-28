@@ -15,7 +15,7 @@ plt.rcParams['font.size'] = 10
 print("Analyzing the 4-6 Hour Problem in detail...")
 
 # Load data
-df = pd.read_csv('/home/ubuntu/processed_smart_meter_data.csv')
+df = pd.read_csv('data/processed_smart_meter_data.csv')
 df['datetime'] = pd.to_datetime(df['datetime'])
 
 print("="*70)
@@ -271,7 +271,7 @@ summary_data = {
     'optimal_solution': 'Load Shifting' if annual_savings > annual_battery_savings else 'Battery Storage'
 }
 
-with open('/home/ubuntu/four_six_hour_problem_summary.txt', 'w') as f:
+with open('four_six_hour_problem_summary.txt', 'w') as f:
     f.write("4-6 HOUR PROBLEM ANALYSIS SUMMARY\n")
     f.write("=" * 40 + "\n\n")
     for key, value in summary_data.items():
